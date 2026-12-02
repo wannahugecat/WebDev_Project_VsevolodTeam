@@ -1,0 +1,107 @@
+/*Contact*/
+
+.contact {
+    padding: 64px 72px 80px 72px;
+    max-width: 800px;
+}
+
+.contact h1 {
+    font-size: 48px;
+    font-weight: normal;
+    margin: 20px 0;
+}
+
+.contactText {
+    font-size: 18px;
+    line-height: 28px;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+/*Form*/
+
+.contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.formRow {
+    display: flex;
+    gap: 24px;
+}
+
+.formRow .formGroup {
+    flex: 1;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.formGroup label {
+    font-size: 16px;
+}
+
+.formGroup input, .formGroup select, .formGroup textarea {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    padding: 12px;
+    background-color: white;
+    border: 1px solid black;
+}
+
+.formGroup input, .formGroup select {
+    height: 48px;
+    padding: 0 12px;
+}
+
+.formGroup input:focus-visible, .formGroup select:focus-visible, .formGroup textarea:focus-visible {
+    outline: 3px solid #0057d9;
+    outline-offset: 2px;
+}
+
+.contactForm button {
+    align-self: flex-start;
+}
+
+/*Messages*/
+
+.error {
+    font-size: 16px;
+    color: #b00020;
+}
+
+.success {
+    margin-top: 24px;
+    font-size: 18px;
+}
+
+/*Responsive design*/
+
+@media (max-width: 1024px) {
+    .contact {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+}
+
+@media (max-width: 599px) {
+    .contact {
+        padding: 32px 20px 48px 20px;
+    }
+
+    .contact h1 {
+        font-size: 34px;
+    }
+
+    .formRow {
+        flex-direction: column;
+    }
+
+    .contactForm button {
+        align-self: stretch;
+    }
+}
